@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>簡單連結網頁</title>
+    <!-- 載入 Tailwind CSS CDN for modern styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* 使用 Inter 字體以獲得乾淨現代的觀感 */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6; /* 淺灰色背景 */
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4">
+
+    <!-- 主容器：置中且有圓角卡片樣式 -->
+    <div class="bg-white p-8 sm:p-12 rounded-xl shadow-2xl max-w-md w-full text-center">
+
+        <!-- 標題 -->
+        <h1 class="text-3xl font-extrabold text-gray-800 mb-4">
+            歡迎來到我的簡單網頁
+        </h1>
+
+        <!-- 說明文字 -->
+        <p class="text-gray-600 mb-8">
+            點擊下方的按鈕即可前往預設的連結。
+            <br class="hidden sm:block">
+            （此連結指向您提供的 Google 表單。）
+        </p>
+
+        <!-- 連結按鈕 -->
+        <a 
+            href="https://docs.google.com/forms/d/e/1FAIpQLScGV6QZ2iCqaCpIT9HtbRljdILUIDX5PAByAVjQFAaqQnTYQw/viewform?usp=dialog" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            class="inline-block px-8 py-3 bg-indigo-600 text-white font-semibold rounded-full shadow-lg 
+                   hover:bg-indigo-700 transition duration-300 ease-in-out transform hover:scale-105 
+                   focus:outline-none focus:ring-4 focus:ring-indigo-500 focus:ring-opacity-50 text-lg w-full sm:w-auto"
+        >
+            前往連結
+        </a>
+    </div>
+
+</body>
+</html>
